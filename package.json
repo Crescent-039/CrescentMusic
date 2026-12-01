@@ -20,7 +20,7 @@
   "type": "module",
   "dependencies": {
     "koffi": "^3.3.8",
-    "music-metadata": "^12.5.0"
+    "music-metadata": "^13.0.2"
   },
   "devDependencies": {
     "electron": "^45.3.3",
