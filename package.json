@@ -19,7 +19,7 @@
   "license": "MIT",
   "type": "module",
   "dependencies": {
-    "koffi": "^3.3.8",
+    "koffi": "^3.6.0",
     "music-metadata": "^12.5.0"
   },
   "devDependencies": {
